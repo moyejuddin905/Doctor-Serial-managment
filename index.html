@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>Login</h2>
+        
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+            
+            <div class="checkbox-group">
+                <input type="checkbox" id="rememberMe">
+                <label href="#" for="rememberMe">৩০ দিন লগইন রাখুন</label>
+            </div>
+            
+            <button type="submit" class="login-btn">Log In</button>
+        </form>
+        <p id="message" style="margin-top: 15px; font-size: 14px;"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
